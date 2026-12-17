@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: stumbleprime-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python start.py
+    healthCheckPath: /health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DEFAULT_NICK
+        value: 'player-deep#<sup>1234'
+      - key: PHOTON_REGION
+        value: 'sa'
+      - key: CORS_ORIGINS
+        value: '*'
+      - key: DATABASE_URL
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: DISCORD_GUILD_ID
+        value: '1574035800008687699'
+      - key: OWNER_DISCORD_ID
+        value: '1237145501950808124'
+      - key: BACKEND_URL
+        sync: false

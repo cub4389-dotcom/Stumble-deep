@@ -1,0 +1,1 @@
+This scaffold is provided for authorized interoperability testing. You are responsible for complying with applicable law, platform terms, and rights related to the APK, backend, trademarks, and services you use.
